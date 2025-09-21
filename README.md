@@ -1,29 +1,46 @@
-# my-app-ts
+# 🚀 MSTROY (Vue 3 + Vite + TypeScript)
 
-This template should help get you started developing with Vue 3 in Vite.
+Приложение на **Vue 3** с использованием **Vite** и **TypeScript**.  
+Шаблон проекта подготовлен для удобной разработки, сборки и последующего развертывания.  
 
-## Recommended IDE Setup
+---
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 📦 Установка
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
 
-### Compile and Hot-Reload for Development
 
-```sh
+🛠️ Режим разработки
+
+Запустить локально с горячей перезагрузкой:
+
 npm run dev
-```
 
-### Compile and Minify for Production
+Приложение будет доступно по адресу:
+👉 http://localhost:5173
 
-```sh
+
+🏗️ Сборка проекта
+
+Собрать оптимизированную версию для продакшена:
+
 npm run build
-```
+
+🔍 Проверка сборки
+
+Запустить собранный проект локально:
+
+npm run preview
+
+📂 Структура проекта
+├── public/          # Статические файлы
+├── src/             # Исходный код приложения
+│   ├── assets/      # Медиа и стили
+│   ├── components/  # Vue-компоненты
+│   ├── views/       # Страницы приложения
+│   ├── App.vue      # Корневой компонент
+│   └── main.ts      # Точка входа
+├── index.html       # HTML-шаблон
+├── package.json     # Настройки npm
+└── vite.config.ts   # Конфигурация Vite
